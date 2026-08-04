@@ -1,0 +1,690 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurelio — Fine Dining</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ─── NAV ─── -->
+<nav id="navbar">
+  <a class="nav-logo" href="#">Au<span>r</span>elio</a>
+  <ul class="nav-links">
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#philosophy">Chef</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#reservation">Reservations</a></li>
+  </ul>
+  <a class="nav-reserve" href="#reservation">Reserve a Table</a>
+  <button class="burger" id="burgerBtn" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="closeMenu">✕</button>
+  <a href="#menu" class="mobile-link">Menu</a>
+  <a href="#philosophy" class="mobile-link">Chef</a>
+  <a href="#experience" class="mobile-link">Experience</a>
+  <a href="#reservation" class="mobile-link">Reservations</a>
+</div>
+
+<!-- ─── HERO ─── -->
+<section id="hero">
+  <div class="hero-bg" id="heroBg"></div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <div class="hero-eyebrow-line"></div>
+      <span>Fine Dining · Milano · Est. 2018</span>
+    </div>
+    <h1 class="hero-title">
+      Aurelio
+      <em>L'arte del gusto</em>
+    </h1>
+    <p class="hero-desc">
+      A sanctuary of modern European cuisine — where impeccable ingredients
+      meet the quiet mastery of the table. Every evening is a composition.
+    </p>
+    <div class="hero-cta">
+      <a href="#reservation" class="btn-primary">Reserve Your Evening</a>
+      <a href="#menu" class="btn-ghost">Explore Menu</a>
+    </div>
+  </div>
+
+  <div class="hero-stats">
+    <div class="stat">
+      <span class="stat-num">2★</span>
+      <span class="stat-label">Michelin</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">18</span>
+      <span class="stat-label">Covers only</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">12</span>
+      <span class="stat-label">Course menu</span>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ─── INTRO BAND ─── -->
+<section id="intro">
+  <div class="intro-inner">
+    <p class="intro-text reveal">
+      At Aurelio, we believe the finest dining is not about abundance —
+      it is about <strong>precision, restraint,</strong> and the
+      poetry of a single perfect ingredient.
+    </p>
+    <div class="intro-divider"></div>
+    <div class="intro-meta reveal">
+      <div class="meta-item">
+        <span class="label">Cuisine</span>
+        <span class="value">Modern European</span>
+      </div>
+      <div class="meta-item">
+        <span class="label">Service</span>
+        <span class="value">Tue – Sun · From 19:00</span>
+      </div>
+      <div class="meta-item">
+        <span class="label">Location</span>
+        <span class="value">Via Montenapoleone, Milano</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── MENU ─── -->
+<section id="menu">
+  <div class="menu-inner">
+    <div class="section-header reveal">
+      <span class="section-label">Seasonal Offering</span>
+      <h2 class="section-title">Signature Dishes</h2>
+      <p class="section-sub">Each plate is a dialogue between season, soil, and craft</p>
+    </div>
+
+    <!-- Tabs -->
+    <div class="menu-tabs reveal">
+      <button class="menu-tab active" data-tab="tasting">Tasting Menu</button>
+      <button class="menu-tab" data-tab="starters">First Course</button>
+      <button class="menu-tab" data-tab="mains">Main Course</button>
+      <button class="menu-tab" data-tab="desserts">Desserts</button>
+      <button class="menu-tab" data-tab="wine">Wine Pairing</button>
+    </div>
+
+    <!-- Tasting Panel -->
+    <div class="menu-panel active" id="tab-tasting">
+      <div class="menu-grid">
+        <div class="dish-card">
+          <img class="dish-img" src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=900&q=80" alt="Signature dish" loading="lazy" />
+          <div class="dish-overlay">
+            <span class="dish-cat">Chef's Selection</span>
+            <h3 class="dish-name">Black Truffle Risotto</h3>
+            <p class="dish-desc">Aged Carnaroli, 24-month Parmigiano, Périgord truffle, truffle oil reduction</p>
+            <span class="dish-price">€ 68 <span>per person</span></span>
+          </div>
+        </div>
+        <div class="dish-card">
+          <img class="dish-img" src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=600&q=80" alt="Dish" loading="lazy" />
+          <div class="dish-overlay">
+            <span class="dish-cat">From the Sea</span>
+            <h3 class="dish-name">Dover Sole en Papillote</h3>
+            <p class="dish-desc">Wild-caught sole, fennel, preserved lemon, caper butter, dill</p>
+            <span class="dish-price">€ 54</span>
+          </div>
+        </div>
+        <div class="dish-card">
+          <img class="dish-img" src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&q=80" alt="Dish" loading="lazy" />
+          <div class="dish-overlay">
+            <span class="dish-cat">From the Land</span>
+            <h3 class="dish-name">Wagyu Tenderloin A5</h3>
+            <p class="dish-desc">Japanese A5, roasted marrow, Bordelaise, watercress purée</p>
+            <span class="dish-price">€ 145</span>
+          </div>
+        </div>
+        <div class="dish-card">
+          <img class="dish-img" src="https://images.unsplash.com/photo-1595587870672-c79b47875c6a?w=600&q=80" alt="Burrata & Heirloom" loading="lazy" />
+          <div class="dish-overlay">
+            <span class="dish-cat">First Course</span>
+            <h3 class="dish-name">Burrata & Heirloom</h3>
+            <p class="dish-desc">Stracciatella, roasted tomato, Taggiasca olive, aged balsamic</p>
+            <span class="dish-price">€ 28</span>
+          </div>
+        </div>
+        <div class="dish-card">
+          <img class="dish-img" src="https://images.unsplash.com/photo-1758972574371-57cf8c42bae8?w=600&q=80" alt="Foie Gras Torchon" loading="lazy" />
+          <div class="dish-overlay">
+            <span class="dish-cat">First Course</span>
+            <h3 class="dish-name">Foie Gras Torchon</h3>
+            <p class="dish-desc">Duck foie gras, Sauternes gelée, brioche, fig chutney</p>
+            <span class="dish-price">€ 46</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-list">
+        <div class="dish-row">
+          <div class="dish-row-top">
+            <span class="dish-row-name">Amuse-Bouche</span>
+            <div class="dish-row-dots"></div>
+            <span class="dish-row-price">incl.</span>
+          </div>
+          <p class="dish-row-desc">Chef's daily selection of three seasonal bites</p>
+        </div>
+        <div class="dish-row">
+          <div class="dish-row-top">
+            <span class="dish-row-name">Burrata & Heirloom</span>
+            <div class="dish-row-dots"></div>
+            <span class="dish-row-price">€ 28</span>
+          </div>
+          <p class="dish-row-desc">Stracciatella, roasted tomato, Taggiasca olive, aged balsamic</p>
+        </div>
+        <div class="dish-row">
+          <div class="dish-row-top">
+            <span class="dish-row-name">Foie Gras Torchon</span>
+            <div class="dish-row-dots"></div>
+            <span class="dish-row-price">€ 46</span>
+          </div>
+          <p class="dish-row-desc">Duck foie gras, Sauternes gelée, brioche, fig chutney</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Starters Panel -->
+    <div class="menu-panel" id="tab-starters">
+      <div class="menu-list" style="border-top:none;">
+        <div class="dish-row">
+          <div class="dish-row-top">
+            <span class="dish-row-name">Oysters Gratinée</span>
+            <div class="dish-row-dots"></div>
+            <span class="dish-row-price">€ 36</span>
+          </div>
+          <p class="dish-row-desc">Gillardeau No.2, champagne mignonette, Gruyère, shallot cream</p>
+        </div>
+        <div class="dish-row">
+          <div class="dish-row-top">
+            <span class="dish-row-name">Tuna Tataki</span>
+            <div class="dish-row-dots"></div>
+            <span class="dish-row-price">€ 42</span>
+          </div>
+          <p class="dish-row-desc">Bluefin tuna, ponzu, daikon, micro shiso, sesame oil</p>
+        </div>
+        <div class="dish-row">
+          <div class="dish-row-top">
+            <span class="dish-row-name">Burrata & Heirloom</span>
+            <div class="dish-row-dots"></div>
+            <span class="dish-row-price">€ 28</span>
+          </div>
+          <p class="dish-row-desc">Stracciatella, roasted tomato, Taggiasca olive, aged balsamic</p>
+        </div>
+        <div class="dish-row">
+          <div class="dish-row-top">
+            <span class="dish-row-name">Foie Gras Torchon</span>
+            <div class="dish-row-dots"></div>
+            <span class="dish-row-price">€ 46</span>
+          </div>
+          <p class="dish-row-desc">Duck foie gras, Sauternes gelée, brioche, fig chutney</p>
+        </div>
+        <div class="dish-row">
+          <div class="dish-row-top">
+            <span class="dish-row-name">Crab Bisque</span>
+            <div class="dish-row-dots"></div>
+            <span class="dish-row-price">€ 32</span>
+          </div>
+          <p class="dish-row-desc">Blue crab, cognac, cream, tarragon, crouton</p>
+        </div>
+        <div class="dish-row">
+          <div class="dish-row-top">
+            <span class="dish-row-name">Beef Carpaccio</span>
+            <div class="dish-row-dots"></div>
+            <span class="dish-row-price">€ 38</span>
+          </div>
+          <p class="dish-row-desc">Piedmont beef, truffle shavings, Parmigiano, capers, rocket</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mains Panel -->
+    <div class="menu-panel" id="tab-mains">
+      <div class="menu-list" style="border-top:none;">
+        <div class="dish-row">
+          <div class="dish-row-top">
+            <span class="dish-row-name">Wagyu A5 Tenderloin</span>
+            <div class="dish-row-dots"></div>
+            <span class="dish-row-price">€ 145</span>
+          </div>
+          <p class="dish-row-desc">Japanese A5, roasted marrow, Bordelaise, watercress purée</p>
+        </div>
+        <div class="dish-row">
+          <div class="dish-row-top">
+            <span class="dish-row-name">Dover Sole Meunière</span>
+            <div class="dish-row-dots"></div>
+            <span class="dish-row-price">€ 54</span>
+          </div>
+          <p class="dish-row-desc">Wild-caught sole, brown butter, capers, lemon, parsley</p>
+        </div>
+        <div class="dish-row">
+          <div class="dish-row-top">
+            <span class="dish-row-name">Agnello al Forno</span>
+            <div class="dish-row-dots"></div>
+            <span class="dish-row-price">€ 62</span>
+          </div>
+          <p class="dish-row-desc">Rack of lamb, rosemary jus, white bean purée, gremolata</p>
+        </div>
+        <div class="dish-row">
+          <div class="dish-row-top">
+            <span class="dish-row-name">Black Truffle Risotto</span>
+            <div class="dish-row-dots"></div>
+            <span class="dish-row-price">€ 68</span>
+          </div>
+          <p class="dish-row-desc">Aged Carnaroli, 24-month Parmigiano, Périgord truffle</p>
+        </div>
+        <div class="dish-row">
+          <div class="dish-row-top">
+            <span class="dish-row-name">Lobster Thermidor</span>
+            <div class="dish-row-dots"></div>
+            <span class="dish-row-price">€ 110</span>
+          </div>
+          <p class="dish-row-desc">Breton lobster, cognac cream, Gruyère, tarragon</p>
+        </div>
+        <div class="dish-row">
+          <div class="dish-row-top">
+            <span class="dish-row-name">Pigeon en Croûte</span>
+            <div class="dish-row-dots"></div>
+            <span class="dish-row-price">€ 72</span>
+          </div>
+          <p class="dish-row-desc">Wood pigeon, pâté en croûte, Périgueux sauce, celeriac</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Desserts Panel -->
+    <div class="menu-panel" id="tab-desserts">
+      <div class="menu-list" style="border-top:none;">
+        <div class="dish-row">
+          <div class="dish-row-top">
+            <span class="dish-row-name">Valrhona Soufflé</span>
+            <div class="dish-row-dots"></div>
+            <span class="dish-row-price">€ 24</span>
+          </div>
+          <p class="dish-row-desc">Valrhona Guanaja 70%, crème anglaise, sea salt — 20 min wait</p>
+        </div>
+        <div class="dish-row">
+          <div class="dish-row-top">
+            <span class="dish-row-name">Tarte Tatin</span>
+            <div class="dish-row-dots"></div>
+            <span class="dish-row-price">€ 18</span>
+          </div>
+          <p class="dish-row-desc">Caramelised Normandy apple, crème fraîche, Calvados</p>
+        </div>
+        <div class="dish-row">
+          <div class="dish-row-top">
+            <span class="dish-row-name">Petit Fours</span>
+            <div class="dish-row-dots"></div>
+            <span class="dish-row-price">€ 16</span>
+          </div>
+          <p class="dish-row-desc">Chef's selection of mignardises, macarons, truffles</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Wine Panel -->
+    <div class="menu-panel" id="tab-wine">
+      <div class="menu-list" style="border-top:none;">
+        <div class="dish-row">
+          <div class="dish-row-top">
+            <span class="dish-row-name">Classic Pairing · 5 glasses</span>
+            <div class="dish-row-dots"></div>
+            <span class="dish-row-price">€ 95</span>
+          </div>
+          <p class="dish-row-desc">Curated Old World selection — Burgundy, Barolo, Sancerre</p>
+        </div>
+        <div class="dish-row">
+          <div class="dish-row-top">
+            <span class="dish-row-name">Prestige Pairing · 5 glasses</span>
+            <div class="dish-row-dots"></div>
+            <span class="dish-row-price">€ 185</span>
+          </div>
+          <p class="dish-row-desc">Grand Cru selections — Chambolle-Musigny, Gaja Barbaresco</p>
+        </div>
+        <div class="dish-row">
+          <div class="dish-row-top">
+            <span class="dish-row-name">Non-Alcoholic Pairing</span>
+            <div class="dish-row-dots"></div>
+            <span class="dish-row-price">€ 55</span>
+          </div>
+          <p class="dish-row-desc">Pressed juices, tea infusions, house-made sodas</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-footer reveal">
+      <p>Prices include VAT. Allergen information available on request.</p>
+      <a href="#reservation" class="btn-primary">Reserve Your Table</a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── PHILOSOPHY / CHEF ─── -->
+<section id="philosophy">
+  <div class="philosophy-banner">
+    <div class="philosophy-banner-bg"></div>
+    <div class="philosophy-banner-content">
+      <p class="philosophy-quote reveal">
+        Cooking is the art of adjustment. You begin with an ingredient and
+        end with a truth about it.
+      </p>
+      <div class="philosophy-author reveal">
+        <div class="philosophy-author-line"></div>
+        <span>Marco Aurelio Fontana · Chef-Patron</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="chef-section">
+    <div class="chef-img-wrap reveal-left">
+      <div class="chef-img-frame"></div>
+      <img class="chef-img" src="https://images.unsplash.com/photo-1607631568010-a87245c0daf8?w=800&q=80" alt="Chef Marco Aurelio Fontana" loading="lazy" />
+      <div class="chef-badge">
+        <span class="chef-badge-num">12</span>
+        <span class="chef-badge-text">Years at the helm</span>
+      </div>
+    </div>
+
+    <div class="chef-content reveal-right">
+      <span class="section-label">The Chef</span>
+      <h2 class="section-title">Marco Aurelio<br>Fontana</h2>
+      <p class="chef-name">Chef-Patron & Founder</p>
+      <p class="chef-bio">
+        Born in the Piedmont countryside, Marco Fontana trained at the
+        Institut Paul Bocuse before apprenticing under Alain Ducasse in Monaco.
+        His philosophy is rooted in a profound respect for Italian terroir —
+        sourcing ingredients from a circle of trusted farms, fishermen,
+        and foragers he has cultivated over two decades.
+      </p>
+      <p class="chef-bio">
+        At Aurelio, every dish is a meditation on restraint: the fewest
+        possible elements, each at its absolute peak. The result is cuisine
+        that feels inevitable — as if no other plate could ever have been.
+      </p>
+      <div class="chef-awards">
+        <div class="award">
+          <span class="award-icon">★</span>
+          <span class="award-text">Two Michelin Stars</span>
+          <span class="award-year">2021–2026</span>
+        </div>
+        <div class="award">
+          <span class="award-icon">◆</span>
+          <span class="award-text">World's 50 Best — No. 34</span>
+          <span class="award-year">2024</span>
+        </div>
+        <div class="award">
+          <span class="award-icon">○</span>
+          <span class="award-text">James Beard Award — Best Chef Europe</span>
+          <span class="award-year">2023</span>
+        </div>
+        <div class="award">
+          <span class="award-icon">◇</span>
+          <span class="award-text">Gambero Rosso — Tre Forchette</span>
+          <span class="award-year">2020–2026</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── EXPERIENCE ─── -->
+<section id="experience">
+  <div class="experience-inner">
+    <div class="section-header reveal">
+      <span class="section-label">The Evening</span>
+      <h2 class="section-title">What to Expect</h2>
+      <p class="section-sub">An evening at Aurelio unfolds at its own quiet rhythm</p>
+    </div>
+    <div class="experience-grid">
+      <div class="exp-card reveal">
+        <span class="exp-num">01</span>
+        <span class="exp-icon">
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="20" y1="6" x2="20" y2="2"/>
+            <path d="M16 10 Q20 6 24 10 Q24 18 20 22 Q16 18 16 10Z"/>
+            <line x1="20" y1="22" x2="20" y2="38"/>
+            <line x1="14" y1="38" x2="26" y2="38"/>
+          </svg>
+        </span>
+        <h3 class="exp-title">Intimate Setting</h3>
+        <p class="exp-text">Aurelio seats just 18 guests per evening, ensuring every table receives the undivided attention of our brigade. Reservations are essential and much sought after.</p>
+      </div>
+      <div class="exp-card reveal" style="transition-delay:0.15s">
+        <span class="exp-num">02</span>
+        <span class="exp-icon">
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M13 4 H27 L24 18 Q24 26 20 28 Q16 26 16 18Z"/>
+            <line x1="20" y1="28" x2="20" y2="36"/>
+            <line x1="14" y1="36" x2="26" y2="36"/>
+          </svg>
+        </span>
+        <h3 class="exp-title">Cellar Selection</h3>
+        <p class="exp-text">Our sommelier curates a cellar of over 1,200 labels, with a particular emphasis on Burgundy, Barolo, and the emerging wines of the Etna hillside.</p>
+      </div>
+      <div class="exp-card reveal" style="transition-delay:0.3s">
+        <span class="exp-num">03</span>
+        <span class="exp-icon">
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="6" y="8" width="28" height="20" rx="1"/>
+            <line x1="6" y1="14" x2="34" y2="14"/>
+            <line x1="20" y1="28" x2="20" y2="34"/>
+            <line x1="12" y1="34" x2="28" y2="34"/>
+            <line x1="11" y1="11" x2="11" y2="11.5"/>
+            <line x1="15" y1="11" x2="15" y2="11.5"/>
+          </svg>
+        </span>
+        <h3 class="exp-title">Private Dining</h3>
+        <p class="exp-text">The chef's table accommodates up to 6 guests in the kitchen itself — a front-row view of the brigade in perfect choreography. Available on request.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── RESERVATION ─── -->
+<section id="reservation">
+  <div class="reservation-split">
+    <div class="reservation-left">
+      <div class="reservation-left-bg"></div>
+      <div class="reservation-left-content">
+        <span class="section-label">Join Us</span>
+        <h2 class="section-title">Reserve<br>Your Evening</h2>
+        <p class="reservation-tagline">
+          Tables at Aurelio are released 60 days in advance.
+          We recommend reserving early to secure your preferred date.
+        </p>
+        <div class="contact-details">
+          <div class="contact-item">
+            <span class="label">Telephone</span>
+            <span class="value">+39 02 7600 4321</span>
+          </div>
+          <div class="contact-item">
+            <span class="label">Email</span>
+            <span class="value">reservations@aurelio.it</span>
+          </div>
+          <div class="contact-item">
+            <span class="label">Address</span>
+            <span class="value">Via Montenapoleone 12, Milano 20121</span>
+          </div>
+          <div class="contact-item">
+            <span class="label">Hours</span>
+            <span class="value">Tuesday – Sunday · 19:00 – 22:30</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reservation-right">
+      <h3 class="form-title">Request a Reservation</h3>
+      <p class="form-sub">Our team will confirm availability within 24 hours</p>
+      <div class="form-grid">
+        <div class="form-group">
+          <label>First Name</label>
+          <input type="text" placeholder="Marco" />
+        </div>
+        <div class="form-group">
+          <label>Last Name</label>
+          <input type="text" placeholder="Rossi" />
+        </div>
+        <div class="form-group">
+          <label>Date</label>
+          <input type="date" />
+        </div>
+        <div class="form-group">
+          <label>Guests</label>
+          <select>
+            <option>1 guest</option>
+            <option>2 guests</option>
+            <option>3 guests</option>
+            <option>4 guests</option>
+            <option>5 – 6 guests</option>
+            <option>Private event (6+)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" placeholder="marco@email.com" />
+        </div>
+        <div class="form-group">
+          <label>Phone</label>
+          <input type="tel" placeholder="+39 333 000 0000" />
+        </div>
+        <div class="form-group full">
+          <label>Special Requests / Dietary Requirements</label>
+          <textarea placeholder="Allergies, celebrations, wine preferences…"></textarea>
+        </div>
+        <p class="form-note">By submitting this request you consent to being contacted by our reservations team. A credit card guarantee will be requested upon confirmation.</p>
+        <button class="btn-submit" type="button">Submit Request</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOOTER ─── -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="nav-logo" href="#">Au<span>r</span>elio</a>
+        <p class="footer-tagline">
+          A sanctuary of modern European cuisine in the heart of Milano.
+          Two Michelin Stars, one enduring philosophy.
+        </p>
+        <div class="footer-social">
+          <a class="social-link" href="#" aria-label="Instagram">ig</a>
+          <a class="social-link" href="#" aria-label="Facebook">fb</a>
+          <a class="social-link" href="#" aria-label="TripAdvisor">ta</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#philosophy">The Chef</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#reservation">Reservations</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Experiences</h4>
+        <ul>
+          <li><a href="#">Chef's Table</a></li>
+          <li><a href="#">Wine Cellar Tour</a></li>
+          <li><a href="#">Private Events</a></li>
+          <li><a href="#">Gift Certificates</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Visit</h4>
+        <ul>
+          <li><a href="#">Via Montenapoleone 12</a></li>
+          <li><a href="#">Milano, 20121</a></li>
+          <li><a href="#">+39 02 7600 4321</a></li>
+          <li><a href="#">reservations@aurelio.it</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 Ristorante Aurelio. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Accessibility</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // ── Nav scroll
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 60);
+  });
+
+  // ── Hero bg loaded
+  window.addEventListener('load', () => {
+    document.getElementById('heroBg').classList.add('loaded');
+  });
+
+  // ── Mobile menu
+  const burgerBtn = document.getElementById('burgerBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  const closeMenu = document.getElementById('closeMenu');
+  burgerBtn.addEventListener('click', () => mobileMenu.classList.add('open'));
+  closeMenu.addEventListener('click', () => mobileMenu.classList.remove('open'));
+  document.querySelectorAll('.mobile-link').forEach(link => {
+    link.addEventListener('click', () => mobileMenu.classList.remove('open'));
+  });
+
+  // ── Menu tabs
+  const tabs = document.querySelectorAll('.menu-tab');
+  const panels = document.querySelectorAll('.menu-panel');
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => t.classList.remove('active'));
+      panels.forEach(p => p.classList.remove('active'));
+      tab.classList.add('active');
+      const target = document.getElementById('tab-' + tab.dataset.tab);
+      if (target) target.classList.add('active');
+    });
+  });
+
+  // ── Scroll reveal
+  const reveals = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('visible'), 0);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -50px 0px' });
+  reveals.forEach(el => observer.observe(el));
+
+  // ── Subtle parallax on hero bg
+  window.addEventListener('scroll', () => {
+    const bg = document.getElementById('heroBg');
+    if (bg) {
+      const offset = window.scrollY * 0.25;
+      bg.style.transform = `translateY(${offset}px)`;
+    }
+  }, { passive: true });
+</script>
+</body>
+</html>
