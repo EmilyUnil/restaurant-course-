@@ -121,7 +121,7 @@ nav.scrolled {
 }
 .nav-links a {
   font-family: 'Jost', sans-serif;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 400;
   letter-spacing: 0.25em;
   text-transform: uppercase;
@@ -143,7 +143,7 @@ nav.scrolled {
 .nav-links a:hover::after { transform: scaleX(1); }
 .nav-reserve {
   font-family: 'Jost', sans-serif;
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 400;
   letter-spacing: 0.3em;
   text-transform: uppercase;
@@ -273,7 +273,7 @@ nav.scrolled {
 }
 .btn-primary {
   font-family: 'Jost', sans-serif;
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 400;
   letter-spacing: 0.3em;
   text-transform: uppercase;
@@ -289,7 +289,7 @@ nav.scrolled {
 .btn-primary:hover { background: var(--gold-light); transform: translateY(-2px); }
 .btn-ghost {
   font-family: 'Jost', sans-serif;
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 400;
   letter-spacing: 0.3em;
   text-transform: uppercase;
@@ -1159,6 +1159,18 @@ footer {
   .intro-meta { flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 30px; }
 
   #menu { padding: 80px 30px; }
+  .menu-tabs {
+    justify-content: flex-start;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    margin-left: -30px;
+    margin-right: -30px;
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+  .menu-tabs::-webkit-scrollbar { display: none; }
+  .menu-tab { padding: 14px 20px; white-space: nowrap; flex-shrink: 0; }
   .menu-grid { grid-template-columns: 1fr; }
   .dish-card:nth-child(1) { grid-column: span 1; }
   .menu-list { grid-template-columns: 1fr; }
@@ -1187,10 +1199,47 @@ footer {
 
 @media (max-width: 640px) {
   .hero-title { font-size: clamp(36px, 11vw, 52px); }
-  .hero-cta { flex-direction: column; align-items: flex-start; }
+  .hero-desc { max-width: 100%; }
+  .hero-cta { flex-direction: column; align-items: stretch; }
+  .hero-cta .btn-primary, .hero-cta .btn-ghost { text-align: center; }
+
+  #intro { padding: 50px 24px; }
+  .intro-text { font-size: clamp(20px, 5vw, 26px); }
+  .intro-meta { gap: 20px; }
+
+  #menu { padding: 60px 24px; }
+  .menu-tabs { margin-left: -24px; margin-right: -24px; padding-left: 24px; padding-right: 24px; }
+  .section-header { margin-bottom: 50px; }
+  .dish-overlay { padding: 20px; }
+  .dish-row { padding: 22px 20px; }
+
+  .chef-section { padding: 0 24px; gap: 40px; }
+  .chef-badge { width: 90px; height: 90px; bottom: -16px; right: -12px; }
+  .chef-badge-num { font-size: 22px; }
+  .chef-content .section-title { font-size: 28px; }
+
+  #experience { padding: 70px 24px; }
+  .exp-card { padding: 36px 26px; }
+
+  .reservation-left-content { padding: 50px 24px; }
+  .reservation-right { padding: 50px 24px; }
+  .form-title { font-size: 22px; }
+
+  footer { padding: 50px 24px 24px; }
+  .footer-social { flex-wrap: wrap; }
 
   .philosophy-banner { height: 50vh; }
+  .philosophy-banner-content { padding: 0 24px; }
   .philosophy-quote { font-size: 20px; }
 
   .footer-top { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 400px) {
+  nav { padding: 16px 20px; }
+  nav.scrolled { padding: 12px 20px; }
+  .nav-logo { font-size: 19px; }
+  .hero-content { padding: 0 20px 50px; }
+  .hero-eyebrow span { font-size: 11px; }
+  .menu-tab { padding: 12px 16px; font-size: 11px; }
 }
